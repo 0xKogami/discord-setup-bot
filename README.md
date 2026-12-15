@@ -75,8 +75,8 @@ Urutan role dari atas ke bawah (pastikan posisi role bot berada tepat di bawah `
 Clone repository, install dependensi, lalu siapkan file `.env` di folder root:
 
 ```bash
-git clone [https://github.com/0xKogami/](https://github.com/0xKogami/)<nama-repo>.git
-cd <nama-repo>
+git clone https://github.com/0xKogami/discord-setup-bot
+cd discord-setup-bot
 npm install
 ```
 Isi file `.env`:
